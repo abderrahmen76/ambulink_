@@ -47,11 +47,11 @@ export default function HomePage() {
                 href={patientDownloadUrl}
                 style={{ backgroundColor: '#003ec7', color: '#ffffff' }}
               >
-                <span>?</span>
+                <span></span>
                 Télécharger l&apos;app patient
               </a>
               <a className="secondary-button" href={mobileDownloadUrl}>
-                <span>?</span>
+                <span></span>
                 Télécharger l&apos;app mobile
               </a>
             </div>
